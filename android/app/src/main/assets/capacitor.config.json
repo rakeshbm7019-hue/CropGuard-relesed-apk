@@ -1,8 +1,0 @@
-{
-	"appId": "com.cropguard.ai",
-	"appName": "CropGuard AI",
-	"webDir": "dist",
-	"server": {
-		"androidScheme": "https"
-	}
-}
